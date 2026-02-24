@@ -63,7 +63,7 @@ The other pain point: attachments. If someone sends you 3 PDFs and a spreadsheet
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/bryancbrandt/forward-to-ai.git
+git clone https://github.com/Breezy-Point-Beach/forward-to-ai.git
 cd forward-to-ai
 npm install
 cp .env.example .env.local
